@@ -41,13 +41,13 @@ export default function Home() {
                     />
                 </div>
                 <div
-                    className="absolute z-[-10] top-20 left-20 h-64 w-24 bg-gradient-to-t from-green-600 to-[#ffffff] rounded-b-full opacity-0 md:opacity-40"></div>
+                    className="absolute z-[-10] top-20 left-20 h-64 w-24 bg-gradient-to-t from-green-600 to-[#ffffff] dark:to-[#0a0a0a] rounded-b-full opacity-0 md:opacity-40"></div>
 
                 <div
-                    className="absolute z-[-10] top-32 right-20 h-96 w-32 bg-gradient-to-t from-[#ffffff] to-green-600 rounded-t-full opacity-0 md:opacity-40"></div>
+                    className="absolute z-[-10] top-32 right-20 h-96 w-32 bg-gradient-to-t from-[#ffffff] dark:from-[#0a0a0a] to-green-600 dark:to-green-600 rounded-t-full opacity-0 md:opacity-40"></div>
 
                 <div
-                    className="absolute z-[-10] bottom-0 left-1/3 h-80 w-28 bg-gradient-to-t from-[#ffffff] to-green-600 rounded-t-full opacity-0 md:opacity-40"></div>
+                    className="absolute z-[-10] bottom-0 left-1/3 h-80 w-28 bg-gradient-to-t from-[#ffffff] dark:from-[#0a0a0a] to-green-600 dark:to-green-600 rounded-t-full opacity-0 md:opacity-40"></div>
             </main>
             <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
             </footer>
