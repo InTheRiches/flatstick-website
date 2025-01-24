@@ -49,8 +49,32 @@ export default function Home() {
                 <div
                     className="absolute z-[-10] bottom-0 left-1/3 h-80 w-28 bg-gradient-to-t from-[#ffffff] dark:from-[#0a0a0a] to-green-600 dark:to-green-600 rounded-t-full opacity-0 md:opacity-40"></div>
             </main>
-            <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-            </footer>
+            <div className="px-6 mx-auto sm:px-8 lg:px-12 max-w-7xl">
+                <div className="grid grid-cols-2 md:col-span-3 lg:grid-cols-3 gap-y-16 gap-x-12">
+                    <div className="col-span-2 md:col-span-3 lg:col-span-2 lg:pr-8">
+                        <div className={"flex flex-row justify-start items-center ml-[-0.6rem]"}>
+                            <img className="w-auto h-12" src="/FlatstickMallet.png" alt="Wavelength Logo"/>
+                            <span
+                                className={"ml-2 text-4xl font-bold text-gray-900 dark:text-slate-50 text-left "}>Flatstick</span>
+                        </div>
+
+                        <p className="text-base leading-relaxed text-gray-600 dark:text-gray-400 mt-7 text-left">Track your putts, analyze detailed stats, and improve your game with ease.</p>
+                        <p className="text-base leading-relaxed text-gray-600 dark:text-gray-400 text-left">Contact
+                            us at: <strong className={"text-cyan-accent"}>flatstickstats@google.com</strong></p>
+                    </div>
+
+                    <div>
+                        <p className="text-sm font-semibold tracking-widest text-gray-400 uppercase">Company</p>
+
+                        <a href="/privacy.html"
+                           className="flex text-base text-black dark:text-gray-400 duration-200 hover:cursor-pointer"> Privacy
+                            Policy </a>
+                    </div>
+                </div>
+
+                <p className="text-sm mt-16 text-center text-gray-600 dark:text-gray-400">© Copyright 2023, All
+                    Rights Reserved by Wavelength</p>
+            </div>
         </div>
     );
 }
