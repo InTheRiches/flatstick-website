@@ -60,7 +60,7 @@ export default function Home() {
 
                         <p className="text-base leading-relaxed text-gray-600 dark:text-gray-400 mt-7 text-left">Track your putts, analyze detailed stats, and improve your game with ease.</p>
                         <p className="text-base leading-relaxed text-gray-600 dark:text-gray-400 text-left">Contact
-                            us at: <strong className={"text-cyan-accent"}>flatstickstats@google.com</strong></p>
+                            us at: <strong className={"text-cyan-accent"}>flatstickstats@gmail.com</strong></p>
                     </div>
 
                     <div className={"z-[100]"}>
